@@ -13,7 +13,7 @@
 - ⚡ Fun fact: I can breathe... obviously.
 
 ### You Think You've Seen It All? Think Again.
-- [**Token v2**](https://token-v2.0xf35.in/) ([App](https://token-v2.0xf35.in/app/) | [Source](https://github.com/0xF35/token-v2)) — Cloud password managers are honeypots with good PR. Token v2 deletes the database completely: **0 servers, 0 stored passwords**, `NIST FIPS 203 ML-KEM-1024` + `64 MiB Argon2id` (~1.2s unlock, `<1ms` per site), non-extractable Worker key custody, and 3-try self-destruct.
+- [**Token v2**](https://token.0xf35.in/) ([App](https://token.0xf35.in/app/) | [Source](https://github.com/0xF35/token-v2)) — Cloud password managers are honeypots with good PR. Token v2 deletes the database completely: **0 servers, 0 stored passwords**, `NIST FIPS 203 ML-KEM-1024` + `64 MiB Argon2id` (~1.2s unlock, `<1ms` per site), non-extractable Worker key custody, and 3-try self-destruct.
 - [**Token v1**](https://token-v1.vercel.app/) ([Source](https://github.com/0xF35/token-v1)) — Where the zero-database chaos started. Your passwords are a joke; upgrade your security game before someone else does.
 
 ### Tools & Technologies I Use 🔧
